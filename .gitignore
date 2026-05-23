@@ -9,3 +9,7 @@ lib
 dist
 documentation/html
 types/*.js
+# Build artifacts
+.pnpm-store
+dist
+target
